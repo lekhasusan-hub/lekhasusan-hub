@@ -1,16 +1,22 @@
-## Hi there 👋
+Name: Dr. Lekha Susan Jacob
 
-<!--
-**lekhasusan-hub/lekhasusan-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designation: Assistant Professor (Special) and Head of Department, Mathematics
 
-Here are some ideas to get you started:
+Institution: Saintgits College of Engineering, Kottayam, Kerala, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Qualification: MSc, MCA, BEd, PhD
+
+PhD Specialization: Mathematics
+
+PhD University: Annamalai University, Tamil Nadu
+
+Teaching Experience: 25 Years
+
+Research Area: Fuzzy Cellular Automata
+
+Professional Memberships:
+
+Academy of Discrete Mathematics and Applications (ADMA)
+Indian Society for Technical Education (ISTE)
+
+Official Email: lekha.susan@saintgits.org
