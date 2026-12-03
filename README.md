@@ -1,6 +1,6 @@
 Name: Dr. Lekha Susan Jacob
 
-Designation: Assistant Professor (Special) and Head of Department, Mathematics
+Designation: Associate Professor  and Head of Department, Mathematics
 
 Institution: Saintgits College of Engineering, Kottayam, Kerala, India
 
